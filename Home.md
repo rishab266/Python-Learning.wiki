@@ -1,6 +1,8 @@
 # Welcome to Project Singularity Documentation (Combined Page)
 
-This single page contains the comprehensive documentation for **Project Singularity: Rishab's Python Data Nexus**, consolidating information typically found across multiple Wiki pages. While the main [README.md](https://github.com/YOUR_USERNAME/YOUR_REPOSITORY#readme) provides a high-level overview, this document dives deeper into the concepts, libraries, code organization, and project goals.
+This single page contains the comprehensive documentation for **Project Singularity: Rishab's Python Data Nexus**. While the main [README.md](https://github.com/rishab266/Python-Learning#readme) provides a high-level overview of the project's goals and structure, this document dives deeper into the concepts, libraries, code organization, and contribution guidelines.
+
+Think of this Wiki as the extended manual and guide for the journey documented in the main repository. It's designed to help you (and me!) navigate the codebase, understand the underlying principles, and potentially contribute.
 
 ---
 
@@ -67,10 +69,9 @@ Follow these steps to get a local copy of the project running and explore the co
 
 1.  **Clone the Repository:**
     ```bash
-    git clone [https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git](https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git)
-    cd YOUR_REPOSITORY
+    git clone [https://github.com/rishab266/Python-Learning.git](https://github.com/rishab266/Python-Learning.git)
+    cd Python-Learning
     ```
-    *(Replace YOUR_USERNAME/YOUR_REPOSITORY with your actual GitHub path)*
 
 2.  **Set up a Virtual Environment (Highly Recommended):**
     *Using `venv` (built-in):*
@@ -364,4 +365,75 @@ This chronicle is continuously evolving. Upcoming missions and areas of focus in
 * **Advanced Algorithm Implementation:**
     * Clustering (e.g., DBSCAN, Hierarchical)
     * Regression (e.g., Lasso, ElasticNet, SVR)
-    * Classification (e.g., Naive Bayes, Gradient
+    * Classification (e.g., Naive Bayes, Gradient Boosting)
+* **Deep Learning Architectures:**
+    * Convolutional Neural Networks (CNNs) for image data.
+    * Recurrent Neural Networks (RNNs) / LSTMs for sequential data.
+* **Natural Language Processing (NLP):**
+    * Text preprocessing techniques.
+    * Feature extraction (TF-IDF, Word Embeddings).
+    * Basic sentiment analysis or text classification models.
+* **Model Evaluation and Selection:**
+    * Cross-validation techniques.
+    * Hyperparameter tuning (GridSearchCV, RandomizedSearchCV).
+    * More evaluation metrics (AUC-ROC, F1-score).
+* **Further Library Exploration:**
+    * Scikit-learn (deeper dive).
+    * Plotly for interactive visualizations.
+    * (Exploratory) Keras, PyTorch.
+* **Big Data Tools (Exploratory):**
+    * Introduction to Spark (PySpark).
+    * Introduction to Dask for parallel computing.
+* **[Add your specific learning objectives here!]**
+
+This roadmap is subject to change based on findings and interests during the exploration.
+
+[Back to Table of Contents](#table-of-contents)
+
+---
+
+## How to Contribute
+
+Thank you for your interest in contributing to Project Singularity! While this is primarily a personal learning repository, constructive feedback and contributions are welcome.
+
+### Reporting Bugs or Suggesting Enhancements
+
+* **Use GitHub Issues:** Please use the [Issues Tab](https://github.com/rishab266/Python-Learning/issues) on the main repository page.
+* **For Bugs:**
+    1.  Provide a clear and descriptive title.
+    2.  Describe the exact steps to reproduce the bug.
+    3.  Explain the behavior you expected to see.
+    4.  Explain the actual behavior you observed.
+    5.  Include relevant environment details (e.g., Python version, library versions, OS).
+* **For Enhancements/Suggestions:**
+    1.  Provide a clear and descriptive title.
+    2.  Explain the enhancement or feature you have in mind.
+    3.  Explain why it would be valuable (e.g., improves clarity, adds useful functionality, fixes an inconsistency).
+
+### Submitting Changes (Pull Requests)
+
+If you'd like to propose direct changes to the code, notebooks, or documentation:
+
+1.  **Fork the Repository:** Click the 'Fork' button on the top right of the [main repository page](https://github.com/rishab266/Python-Learning).
+2.  **Clone Your Fork:** `git clone https://github.com/rishab266/Python-Learning.git` *(Note: Usually you'd clone your fork, e.g., `git clone https://github.com/YOUR_FORK_USERNAME/Python-Learning.git`, but using your main username here for simplicity as requested)*
+3.  **Create a Branch:** Create a descriptively named branch for your changes: `git checkout -b feature/my-cool-addition` or `fix/typo-in-readme`.
+4.  **Make Your Changes:** Implement your fix or feature. Add or modify code, notebooks, documentation, etc.
+5.  **Commit Your Changes:** Use clear and concise commit messages: `git commit -am 'Add explanation for NumPy broadcasting'`
+6.  **Push to Your Fork:** `git push origin feature/my-cool-addition`
+7.  **Open a Pull Request (PR):** Go to your fork on GitHub (`https://github.com/rishab266/Python-Learning`). Click the 'New pull request' or 'Compare & pull request' button. Ensure the base repository is the original (`rishab266/Python-Learning`) and the head repository is your fork and branch. Provide a clear title and description for your PR, explaining the changes and why they are being made.
+
+### Style Guidelines (Optional but Encouraged)
+
+* **Python Code:** Aim for PEP 8 compliance. Use linters like `flake8` if possible.
+* **Notebooks:** Keep notebooks clean and runnable from top to bottom. Include Markdown cells for explanation.
+* **Documentation:** Use clear language. Keep README and Wiki documentation consistent with the code.
+* **Comments:** Comment code where the logic is not immediately obvious.
+
+Let's accelerate our learning trajectories together!
+
+**May your code compile and your insights be profound!**
+
+Happy Analyzing,
+Rishab
+
+[Back to Table of Contents](#table-of-contents)
